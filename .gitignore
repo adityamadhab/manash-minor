@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Database & Local Env
+*.db
+*.sqlite
+*.sqlite3
+.env
+backend/.env
+frontend/.env
+
+# Datasets & Large Artifacts (optional - keep reports/saved_models tracked or regeneratable)
+backend/datasets/spamassassin/*.tar.bz2
+backend/datasets/spamassassin/extracted/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

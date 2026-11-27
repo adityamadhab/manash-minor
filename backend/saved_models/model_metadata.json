@@ -1,0 +1,45 @@
+{
+  "model_name": "MailGuard-logistic_regression",
+  "selected_key": "logistic_regression",
+  "algorithm": "Logistic Regression",
+  "calibration": "Native Probabilistic Output (predict_proba)",
+  "best_params": {
+    "C": 5.0
+  },
+  "training_date": "2026-11-27T07:02:59.756097+00:00",
+  "random_state": 42,
+  "train_size": 4671,
+  "test_size": 1168,
+  "split_ratio": "80% Train / 20% Test (Stratified)",
+  "tfidf_config": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 20000,
+    "vocabulary_size": 20000,
+    "min_df": 2,
+    "max_df": 0.95,
+    "sublinear_tf": true
+  },
+  "preprocessing_steps": [
+    "Missing & empty email removal",
+    "Duplicate text removal",
+    "Safe HTML tag & script stripping",
+    "URL, email, currency & number normalization tokens",
+    "Lowercasing & punctuation removal",
+    "English stopword filtering (preserving negations)",
+    "WordNet lemmatization"
+  ],
+  "dataset": {
+    "dataset_name": "SpamAssassin Public Corpus (2003-2005)",
+    "dataset_source": "https://spamassassin.apache.org/old/publiccorpus/",
+    "raw_records": 6046,
+    "missing_dropped": 5,
+    "duplicates_dropped": 202,
+    "final_records": 5839,
+    "spam_count": 1749,
+    "ham_count": 4090,
+    "spam_ratio": 0.2995
+  }
+}
